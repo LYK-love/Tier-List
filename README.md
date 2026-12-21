@@ -25,4 +25,4 @@
 > 注意：本项目由Codex（AI）生成。
 ## 许可证
 
-MIT License，详见 [LICENSE](LICENSE)。
+MITNC-1.0，详见 [LICENSE](LICENSE)。

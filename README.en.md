@@ -26,4 +26,4 @@ Hosted on **Netlify** and accelerated by **Cloudflare CDN**.
 
 ## License
 
-MIT License. See [LICENSE](LICENSE).
+MITNC-1.0. See [LICENSE](LICENSE).
